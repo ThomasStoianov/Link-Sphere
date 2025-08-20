@@ -1,0 +1,327 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Protest+Strike&display=swap');
+h1 {
+    font-family: 'Protest Strike', serif;
+}
+
+header {
+    height: 150px;
+    width: 100%;
+    background-color: black;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header .container-grid {
+    width: 90%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#logo {
+    width: 200px;
+    height: 100px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    color: white;
+}
+
+#logo img {
+    width: 175px;
+    height: 175px;
+}
+
+#logo h1 {
+    font-size: 50px;
+}
+
+span {
+    color: #9E0BFC;
+}
+
+#botoes {
+    width: 400px;
+    height: 50px;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#login {
+    width: 100px;
+    height: 40px;
+
+    background-color: #9E0BFC;
+    border: none;
+    border-radius: 10px;
+
+    font-size: 20px;
+    color: white;
+
+    cursor: pointer;
+}
+
+#cadastro {
+    width: 100px;
+    height: 40px;
+
+    background-color: #9E0BFC;
+    border: none;
+    border-radius: 10px;
+
+    font-size: 20px;
+    color: white;
+
+    cursor: pointer;
+}
+
+#secao-objetivo {
+    width: 100%;
+    height: 500px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#secao-objetivo .container-grid {
+    width: 90%;
+    height: 400px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.texto {
+    width: 50%;
+    height: 400px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+.texto h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.texto p {
+    font-size: 25px;
+    line-height: 1.5em;
+}
+
+#secao-objetivo .container-grid img {
+    width: 400px;
+    height: 400px;
+}
+
+#empresas-parceiras {
+    width: 100%;
+    height: 500px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background-color: black;
+}
+
+#empresas-parceiras .container-grid {
+    width: 90%;
+    height: 400px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#empresas {
+    width: 90%;
+    height: 400px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#empresas-parceiras .container-grid h2 {
+    text-align: center;
+    color: white;
+    font-size: 40px;
+}
+
+.fundo-empresa {
+    width: 300px;
+    height: 300px;
+
+    background-color: #D9D9D9;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border: none;
+    border-radius: 10px;
+}
+
+#empresas img {
+    width: 250px;
+}
+
+#alunos-beneficiados {
+    width: 100%;
+    height: 600px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#alunos-beneficiados .container-grid {
+    width: 90%;
+    height: 600px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#alunos-beneficiados .container-grid h2 {
+    font-size: 40px;
+    margin-bottom: 50px;
+}
+
+#alunos {
+    width: 90%;
+
+    display: flex;
+    justify-content: space-around;
+}
+
+.aluno {
+    width: 300px;
+    height: 450px;
+
+    background-color: black;
+
+    border: none;
+    border-radius: 15px;
+
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.aluno img {
+    width: 250px;
+}
+
+.aluno p {
+    font-size: 25px;
+}
+
+#conexoes {
+    width: 100%;
+    height: 500px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#conexoes .container-grid {
+    width: 90%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#conexoes .container-grid img {
+    width: 400px;
+    height: 400px;
+}
+
+footer {
+    width: 100%;
+    height: 200px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: black;
+}
+
+footer .container-grid {
+    width: 90%;
+
+    display: flex;
+    justify-content: space-between;
+}
+
+#redes-sociais {
+    height: 200px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#logos-redes {
+    width: 200px;
+
+    display: flex;
+    justify-content: space-between;
+}
+
+#redes-sociais h3 {
+    color: white;
+    margin-bottom: 20px;
+
+    font-size: 25px;
+}
+
+#logos-redes img {
+    width: 50px;
+}
+
+#endereco {
+    width: 400px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    color: white;
+}
+
+#endereco h3 {
+    font-size: 25px;
+}
+
+#endereco p {
+    line-height: 1.5em;
+}
